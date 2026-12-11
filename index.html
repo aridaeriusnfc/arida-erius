@@ -86,10 +86,14 @@
     .copy h1 { font-size: clamp(30px, 9vw, 42px); }
     .copy p { margin-top: 10px; font-size: 14px; max-width: 300px; }
     .cta { margin-top: 20px; }
-    .hands-slot { flex: 1 0 auto; width: 100%; min-height: max(280px, 40svh); }
+    .hands-slot { flex: 1 0 auto; width: 100%; min-height: max(270px, 37svh); }
     .verse { width: calc(100% - 40px); max-width: 400px; font-size: 13px; padding-bottom: max(22px, env(safe-area-inset-bottom)); }
     .logos { display: none; }
     @media (max-height: 720px) { .copy h1 { font-size: clamp(28px, 8.2vw, 36px); } .copy p { font-size: 13px; } .cta { margin-top: 16px; } .verse { font-size: 12px; } }
+    /* La frase completa, en orden: las dos primeras en gris, la última resalta */
+    .copy .lema { margin-top: 14px; max-width: none; font-size: clamp(17px, 5vw, 21px); line-height: 1.32; letter-spacing: -.015em; color: var(--mute); }
+    .copy .lema strong { display: inline-block; margin-top: 4px; font-weight: 600; color: var(--ink); }
+    @media (max-height: 720px) { .copy .lema { font-size: 16px; margin-top: 10px; } }
   </style>
 </head>
 <body>
@@ -103,8 +107,8 @@
     <div class="ae-slot" id="ae-slot" aria-hidden="true"></div>
     <p class="piece-tag" id="piece">Pieza única</p>
     <div class="copy">
-      <h1 id="hero-title"><span>Gracias por tu compra.</span>Tú eres parte de ello.</h1>
-      <p>No todos lo entienden. No todos lo llevan.</p>
+      <h1 id="hero-title">Gracias por tu compra.</h1>
+      <p class="lema">No todos lo entienden.<br>No todos lo llevan.<br><strong>Tú eres parte de ello.</strong></p>
       <div class="cta"><a href="https://instagram.com/aridaerius" target="_blank" rel="noopener">Instagram</a></div>
     </div>
     <div class="hands-slot" id="hands-slot" aria-hidden="true"></div>
